@@ -1,0 +1,98 @@
+# Tor state file last generated on 2026-02-26 12:09:51 local time
+# Other times below are in UTC
+# You *do not* need to edit this file.
+
+CircuitBuildTimeBin 955 3
+CircuitBuildTimeBin 965 1
+CircuitBuildTimeBin 975 3
+CircuitBuildTimeBin 985 3
+CircuitBuildTimeBin 995 1
+CircuitBuildTimeBin 1015 2
+CircuitBuildTimeBin 1025 2
+CircuitBuildTimeBin 1035 4
+CircuitBuildTimeBin 1045 2
+CircuitBuildTimeBin 1055 1
+CircuitBuildTimeBin 1065 1
+CircuitBuildTimeBin 1075 2
+CircuitBuildTimeBin 1125 2
+CircuitBuildTimeBin 1135 2
+CircuitBuildTimeBin 1145 1
+CircuitBuildTimeBin 1155 1
+CircuitBuildTimeBin 1205 1
+CircuitBuildTimeBin 1225 1
+CircuitBuildTimeBin 1255 1
+CircuitBuildTimeBin 1265 1
+CircuitBuildTimeBin 1275 1
+CircuitBuildTimeBin 1285 1
+CircuitBuildTimeBin 1305 2
+CircuitBuildTimeBin 1315 1
+CircuitBuildTimeBin 1325 1
+CircuitBuildTimeBin 1335 2
+CircuitBuildTimeBin 1365 2
+CircuitBuildTimeBin 1395 1
+CircuitBuildTimeBin 1415 1
+CircuitBuildTimeBin 1435 1
+CircuitBuildTimeBin 1455 1
+CircuitBuildTimeBin 1475 1
+CircuitBuildTimeBin 1505 2
+CircuitBuildTimeBin 1535 2
+CircuitBuildTimeBin 1555 1
+CircuitBuildTimeBin 1565 1
+CircuitBuildTimeBin 1575 1
+CircuitBuildTimeBin 1585 1
+CircuitBuildTimeBin 1595 1
+CircuitBuildTimeBin 1605 1
+CircuitBuildTimeBin 1615 3
+CircuitBuildTimeBin 1645 1
+CircuitBuildTimeBin 1655 1
+CircuitBuildTimeBin 1675 1
+CircuitBuildTimeBin 1695 1
+CircuitBuildTimeBin 1705 3
+CircuitBuildTimeBin 1715 1
+CircuitBuildTimeBin 1745 1
+CircuitBuildTimeBin 1795 1
+CircuitBuildTimeBin 1815 1
+CircuitBuildTimeBin 1845 1
+CircuitBuildTimeBin 1855 1
+CircuitBuildTimeBin 1865 1
+CircuitBuildTimeBin 1875 1
+CircuitBuildTimeBin 1885 2
+CircuitBuildTimeBin 1905 1
+CircuitBuildTimeBin 1955 3
+CircuitBuildTimeBin 1965 1
+CircuitBuildTimeBin 1975 2
+CircuitBuildTimeBin 2035 1
+CircuitBuildTimeBin 2155 1
+CircuitBuildTimeBin 2165 1
+CircuitBuildTimeBin 2215 1
+CircuitBuildTimeBin 2225 2
+CircuitBuildTimeBin 2245 1
+CircuitBuildTimeBin 2285 1
+CircuitBuildTimeBin 2305 1
+CircuitBuildTimeBin 2465 1
+CircuitBuildTimeBin 2555 1
+Dormant 0
+Guard in=default rsa_id=B7214D02707DC541AEF1213755E31E691E6A4162 nickname=friedman sampled_on=2026-02-20T12:31:32 sampled_idx=0 sampled_by=0.4.9.5 listed=1 confirmed_on=2026-02-21T02:24:14 confirmed_idx=0 pb_use_attempts=12.000000 pb_use_successes=12.000000 pb_circ_attempts=35.000000 pb_circ_successes=34.000000 pb_successful_circuits_closed=33.000000 pb_collapsed_circuits=1.000000 pb_timeouts=1.000000
+Guard in=default rsa_id=677D030CAFE2460C037C078BC3A0C3576AB119EE nickname=prsv sampled_on=2026-02-15T15:44:49 sampled_idx=1 sampled_by=0.4.9.5 listed=1 confirmed_on=2026-02-15T05:37:46 confirmed_idx=1 pb_use_attempts=10.000000 pb_use_successes=10.000000 pb_circ_attempts=33.000000 pb_circ_successes=33.000000 pb_successful_circuits_closed=32.000000 pb_collapsed_circuits=1.000000
+Guard in=default rsa_id=9FE14A0E533815C040A380388640F7C0936C85CE nickname=Collateral sampled_on=2026-02-19T22:25:54 sampled_idx=2 sampled_by=0.4.9.5 listed=1 confirmed_on=2026-02-24T18:04:05 confirmed_idx=2
+Guard in=default rsa_id=5E1E014EEAF998F0F75867233FA18768C5EE7F62 nickname=OnlyRelays sampled_on=2026-02-19T02:41:19 sampled_idx=3 sampled_by=0.4.9.5 listed=1
+Guard in=default rsa_id=0CDCFB0B6E1500E57BDD7F240543EBAEF81C11CA nickname=TheLoneGunmen sampled_on=2026-02-16T06:26:36 sampled_idx=4 sampled_by=0.4.9.5 listed=1
+Guard in=default rsa_id=AD0FCFD83EA4899DB34735E599701592DEA13690 nickname=torbogen sampled_on=2026-02-15T16:31:24 sampled_idx=5 sampled_by=0.4.9.5 listed=1
+Guard in=default rsa_id=58214F460A2EB3EC745DFED36D190316132AE3B1 nickname=prsv sampled_on=2026-02-17T10:05:56 sampled_idx=6 sampled_by=0.4.9.5 listed=1
+Guard in=default rsa_id=F82126287D1E83F41214090BAD9FF6D6BB0257C6 nickname=Joul sampled_on=2026-02-21T15:10:46 sampled_idx=7 sampled_by=0.4.9.5 listed=1
+Guard in=default rsa_id=1D81BBCFE8E9211608144BFE7913BD507A828172 nickname=nasir sampled_on=2026-02-18T19:43:56 sampled_idx=8 sampled_by=0.4.9.5 listed=1
+Guard in=default rsa_id=36BF4C04D566C50BDFBF891C15D1DF0341C93685 nickname=Sorjonen sampled_on=2026-02-19T02:45:53 sampled_idx=9 sampled_by=0.4.9.5 listed=1
+Guard in=default rsa_id=09F9CD95B472256DFDFF666A0CFD82A3F3CE3514 nickname=chinachinachina sampled_on=2026-02-20T01:01:01 sampled_idx=10 sampled_by=0.4.9.5 listed=1
+Guard in=default rsa_id=02284B5C2174C4E170E62C30A25BFC77CCB4B851 nickname=homik sampled_on=2026-02-16T06:12:47 sampled_idx=11 sampled_by=0.4.9.5 listed=1
+Guard in=default rsa_id=C3A13EC59D6D58C3F75FFC1A5701F7793179180B nickname=prsv sampled_on=2026-02-24T19:19:46 sampled_idx=12 sampled_by=0.4.9.5 listed=1
+Guard in=default rsa_id=11DF0017A43AF1F08825CD5D973297F81AB00FF3 nickname=gGDHjdcC6zAlM8k08lX sampled_on=2026-02-25T21:39:17 sampled_idx=13 sampled_by=0.4.9.5 listed=1
+Guard in=default rsa_id=A594FDA26BD3C74C22DA74B5A078BAEB085AD481 nickname=0xdeadbeef sampled_on=2026-02-24T07:32:34 sampled_idx=14 sampled_by=0.4.9.5 listed=1
+Guard in=default rsa_id=7175B61349B26D68DBAC0298EBBBE1C0B9DAB457 nickname=BoomerBile sampled_on=2026-02-24T20:08:26 sampled_idx=15 sampled_by=0.4.9.5 listed=1
+Guard in=default rsa_id=FFE9C4D14BB2BB94E7994A02C60EAF891EC0C5CC nickname=anarchosyndical7 sampled_on=2026-02-14T11:43:44 sampled_idx=16 sampled_by=0.4.9.5 listed=1
+Guard in=default rsa_id=A8AFBC8FCC614445072737E4CA9435A3070C9C03 nickname=jack sampled_on=2026-02-24T19:19:15 sampled_idx=17 sampled_by=0.4.9.5 listed=1
+Guard in=default rsa_id=87B3557F3E792217E2BC4E9923EACA4AEC5BA9C3 nickname=f89g65f21 sampled_on=2026-02-22T18:11:24 sampled_idx=18 sampled_by=0.4.9.5 listed=1
+Guard in=default rsa_id=606ECD67567ED6C84CA379BD4E7B6EB70C47FA47 nickname=2bel sampled_on=2026-02-25T07:05:00 sampled_idx=19 sampled_by=0.4.9.5 listed=1
+LastWritten 2026-02-26 03:09:51
+MinutesSinceUserActivity 3
+TorVersion Tor 0.4.9.5 (git-1442ca4852283d66)
+TotalBuildTimes 98

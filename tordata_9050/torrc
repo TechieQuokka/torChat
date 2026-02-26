@@ -1,0 +1,6 @@
+SocksPort 9050
+ControlPort 9051
+DataDirectory C:/Users/seung/Documents/console_project/torChat/tordata_9050
+HiddenServiceDir C:/Users/seung/Documents/console_project/torChat/tordata_9050/hidden_service
+HiddenServicePort 9999 127.0.0.1:9052
+Log notice stdout

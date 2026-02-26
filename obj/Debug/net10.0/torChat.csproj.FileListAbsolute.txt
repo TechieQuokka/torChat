@@ -1,0 +1,14 @@
+C:\Users\seung\Documents\console_project\torChat\bin\Debug\net10.0\torChat.exe
+C:\Users\seung\Documents\console_project\torChat\bin\Debug\net10.0\torChat.deps.json
+C:\Users\seung\Documents\console_project\torChat\bin\Debug\net10.0\torChat.runtimeconfig.json
+C:\Users\seung\Documents\console_project\torChat\bin\Debug\net10.0\torChat.dll
+C:\Users\seung\Documents\console_project\torChat\bin\Debug\net10.0\torChat.pdb
+C:\Users\seung\Documents\console_project\torChat\obj\Debug\net10.0\torChat.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\seung\Documents\console_project\torChat\obj\Debug\net10.0\torChat.AssemblyInfoInputs.cache
+C:\Users\seung\Documents\console_project\torChat\obj\Debug\net10.0\torChat.AssemblyInfo.cs
+C:\Users\seung\Documents\console_project\torChat\obj\Debug\net10.0\torChat.csproj.CoreCompileInputs.cache
+C:\Users\seung\Documents\console_project\torChat\obj\Debug\net10.0\torChat.dll
+C:\Users\seung\Documents\console_project\torChat\obj\Debug\net10.0\refint\torChat.dll
+C:\Users\seung\Documents\console_project\torChat\obj\Debug\net10.0\torChat.pdb
+C:\Users\seung\Documents\console_project\torChat\obj\Debug\net10.0\torChat.genruntimeconfig.cache
+C:\Users\seung\Documents\console_project\torChat\obj\Debug\net10.0\ref\torChat.dll
